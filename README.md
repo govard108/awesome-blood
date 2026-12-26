@@ -707,6 +707,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [vena](https://github.com/antonsxh/vena) - Encrypted Matrix client for agents with a CLI, MCP server and terminal interface.
 - [Tarot-Mcp-Blood](https://github.com/Traves-Theberge/Tarot-Mcp-Blood) - MCP server for tarot readings.
 - [pi-blood](https://github.com/arhen/pi-blood) - Port of the Pi terminal coding agent, alpha.
+- [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI.
 
 ### Databases and data engines
 
