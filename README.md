@@ -527,6 +527,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-pgkit](https://github.com/ericfode/blood-pgkit) - PostgreSQL helpers for typed tables, schema checks and throwaway test databases.
 - [hemo (syamilAbdillah)](https://github.com/syamilAbdillah/hemo) - Event-sourced aggregates and policies on FoundationDB.
 - [czernina](https://github.com/immannino/czernina) - DuckDB adapter for the official `sql` package with typed rows, transactions and migrations.
+- [linq](https://github.com/dzmitrys-dev/linq-blood-lang) - Pre-alpha query library with C# LINQ-style operators over lists and streams, and a typed SQL builder for SQLite and PostgreSQL.
 
 ### AI and agent libraries
 
