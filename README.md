@@ -463,7 +463,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [graphql-blood](https://github.com/bl42/graphql-blood) - GraphQL server that runs the same operation in a test or over HTTP, experimental.
 - [blood-inertia](https://github.com/logres-io/blood-inertia) - Inertia adapter for the official `http` package.
 - [vein (psnwd)](https://github.com/psnwd/vein) - HTTP framework with typed inputs, middleware, sessions, WebSockets and HTTP/2.
-- [Kardio](https://github.com/dzmitrys-dev/kardio) - Pre-alpha web framework with app scaffolding, code generators and contract checks that suggest patches; its HTTP server is still in development.
+- [Kardio](https://github.com/dzmitrys-dev/kardio) - Pre-alpha web framework with an HTTP server, app scaffolding, code generators and contract checks that suggest patches.
 
 ### Authentication
 
