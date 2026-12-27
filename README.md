@@ -585,6 +585,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [bqr](https://github.com/B-Kingston/bqr) - QR code encoder with terminal, SVG and PNG output. ([Site](https://blood-qr.org/))
 - [blxl](https://github.com/Kyza/blxl) - JPEG XL encoder and decoder with command-line tools and a WebAssembly converter. ([Site](https://kyza.github.io/blxl/))
 - [bparquet](https://github.com/RyanCallahan312/bparquet) - Reads and writes Apache Parquet files, with a command-line tool, early.
+- [blood-finance](https://github.com/dpraanav558-glitch/blood-finance) - Works out loans, interest, returns, bonds and leases, and prints every step of each result.
 
 ### JavaScript packages built with Blood
 
