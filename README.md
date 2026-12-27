@@ -955,6 +955,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [fingerbeat](https://github.com/threebdev/fingerbeat) - Shows your pulse through a phone camera, not for medical use. ([Play](https://fingerbeat.threeb.dev))
 - [bloodopolis](https://github.com/SuarezPM/bloodopolis) - City builder ported from Micropolis that also runs a country of 1,000 cities. ([Play](https://bloodopolis.vercel.app))
 - [vita](https://github.com/acifani/vita) - Conway's Game of Life in WebAssembly with interchangeable Go and Blood engines. ([Play](https://acifani.github.io/vita/))
+- [Blood Games](https://github.com/dpraanav558-glitch/blood-games) - Twenty small arcade games with 100 levels each and a high score list. ([Play](https://blood-games.pranavdhabale.workers.dev))
 
 ### Game ports and tools
 
