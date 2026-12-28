@@ -777,6 +777,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [gapdiff](https://github.com/heyitslks/gapdiff) - Finds where a file differs between two machines that share no network.
 - [runut](https://github.com/satyakwok/runut) - Finds failed requests in JSON and logfmt logs and groups them by the first problem seen. ([Site](https://runut.satyakwok.dev))
 - [workspace-launcher](https://github.com/lalvarezt/workspace-launcher) - Finds workspace folders and Git branches in the terminal and switches to them.
+- [bcloc](https://github.com/caspiano/blood-cloc) - Counts code, comments and blank lines by language.
 
 ### Git and code review
 
