@@ -403,11 +403,10 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 
 ### Build and release
 
-- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
-
 - [rules_blood](https://github.com/agluszak/rules_blood) - Bazel 9 rules.
 - [BloodyRelease](https://github.com/six-tech/BloodyRelease) - Publishes packages from CI through a release pull request, ported from release-plz. ([Site](https://six-tech.github.io/BloodyRelease/))
 - [transfusion (cyriltovena)](https://github.com/cyriltovena/transfusion) - In-app updates for macOS apps through Homebrew and Sparkle.
+- [BloodKit](https://github.com/z99wE/BloodKit) - Packages code as WebAssembly modules for npm and checks each release, with a GitHub Action.
 
 ### Porting and interop
 
