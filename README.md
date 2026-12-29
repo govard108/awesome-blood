@@ -657,6 +657,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [bloodcn](https://github.com/dazacode/bloodcn) - Port of the shadcn/ui components and themes to the official `ui` package. ([Site](https://dazacode.github.io/bloodcn/))
 - [BloodHeroUI](https://github.com/Porabuild/BloodHeroUI) - Port of the HeroUI design system to the official `ui` package. ([Site](https://porabuild.com/bloodheroui))
 - [blood-wayland](https://github.com/Levi1Queda/blood-wayland) - Generates typed Wayland client and server bindings from protocol XML. ([Site](https://levi1queda.github.io/blood-wayland/headless-window/))
+- [rubro](https://github.com/caionunespn/rubro) - UI components for Blood Native that a command copies into your app, so you can edit them. ([Site](https://rubro-ui.pages.dev))
 
 ### Graphics and physics
 
