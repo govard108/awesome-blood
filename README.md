@@ -493,6 +493,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-html-template](https://github.com/grierj/blood-html-template) - Context-aware templates modeled on Go's `html/template`.
 - [btmpl](https://github.com/Markgatcha/btmpl) - Jinja2-compatible templates as a library and a CLI.
 - [daywalker](https://github.com/knorthfield/daywalker) - HTML template language with components and typed properties.
+- [bleedability](https://github.com/v2nt/bleedability) - Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability.
 
 ### Networking and messaging
 
