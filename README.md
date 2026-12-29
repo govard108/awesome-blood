@@ -224,6 +224,7 @@ _Everything Anomaly publishes about the language. The compiler, standard library
 - [Releases](https://github.com/anomalyco/blood/releases) 🎖️ - Prebuilt compilers with checksums and upgrade notes.
 
 ### Command-line tools
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256, verified rootfs assembly; one 0.8 MB static binary, no daemon (MIT).
 
 - [bgrep](https://github.com/anomalyco/blood/tree/HEAD/apps/bgrep) 🎖️ - Recursive search with output compatible with ripgrep.
 - [bfd](https://github.com/anomalyco/blood/tree/HEAD/apps/bfd) 🎖️ - File finder with the interface of fd.
