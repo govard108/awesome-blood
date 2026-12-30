@@ -873,6 +873,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [burl](https://github.com/maria-rcks/burl) - Downloads files over HTTP and HTTPS on Linux and passes other requests to curl, early.
 - [blsd](https://github.com/stolinski/blsd) - Directory listing with colors and icons, a replacement for lsd.
 - [bfff](https://github.com/ManzoliW/bfff) - Typo-resistant file finder and text search with an MCP server, ported from the fff search core.
+- [onegig](https://github.com/eladser/onegig) - Opens JSON files of 1 GB and more in a browser tab, with a size map, tables and full-file search. ([Site](https://onegig.eladser.dev))
 
 ### Git and code review
 
