@@ -688,7 +688,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [bloodcn](https://github.com/dazacode/bloodcn) - Port of the shadcn/ui components and themes to the official `ui` package. ([Site](https://dazacode.github.io/bloodcn/))
 - [Pora.UI](https://github.com/Porabuild/PoraUI) - Native UI component system for the official `ui` package, with bindings for Rune and GPUI. ([Site](https://porabuild.com/poraui))
 - [blood-wayland](https://github.com/Levi1Queda/blood-wayland) - Generates typed Wayland client and server bindings from protocol XML. ([Site](https://levi1queda.github.io/blood-wayland/headless-window/))
-- [rubro](https://github.com/caionunespn/rubro) - UI components for Blood Native that a command copies into your app, so you can edit them. ([Site](https://rubro-ui.pages.dev))
+- [rubro](https://github.com/caionunespn/rubro) - UI components for Blood Native and blood-web that a command copies into your app, so you can edit them. ([Site](https://rubro-ui.pages.dev))
 - [zrowui](https://github.com/StringNick/zrowui) - GPU-drawn UI engine for desktop, mobile and web apps from one tree of views. ([Site](https://ui.zrow.dev))
 - [pulse-blood](https://github.com/Ash20pk/pulse-blood) - Animated UI kit of forms, charts, navigation and page sections, partly available for React.
 - [SerumUI](https://github.com/rishabhx29/serumui) - Component library to copy and paste, with palettes and a browser showcase. ([Site](https://serumui.pages.dev))
