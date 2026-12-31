@@ -1201,6 +1201,7 @@ _Speed claims in project descriptions come from their authors. Read the methodol
 - [Blood Bank](https://bloodbank.console.so/) - Installs and type-checks each package it lists, and shows the result. ([Source](https://github.com/consolelabs/bloodbank))
 - [Cells](https://r3diance.github.io/cells/) - Package search with versions and the access each package asks for. ([Source](https://github.com/R3DIANCE/cells))
 - [Blood Supply](https://blood.supply/registry/) - Index of tagged packages with dependencies and permissions.
+- [bloodbank.sh](https://bloodbank.sh) - Package index with capability badges, generated API docs and ecosystem stats, itself written in Blood. ([Source](https://github.com/wes/bloodbank))
 
 ### Project directories
 
