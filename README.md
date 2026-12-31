@@ -568,6 +568,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [linq](https://github.com/dzmitrys-dev/linq-blood-lang) - Pre-alpha query library with C# LINQ-style operators over lists and streams, and a typed SQL builder for SQLite and PostgreSQL.
 - [Bloody Duck](https://github.com/crazy-treyn/bloody-duck) - Embeds DuckDB in native programs or the browser, with Arrow support, experimental.
 - [blood-spark](https://github.com/com-vitthalmirji/blood-spark) - Apache Spark client that speaks Spark Connect over gRPC, with a command-line tool. ([Site](https://blood-spark.dev))
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) - SQL Server driver with parameterized queries, transactions and bulk copy over TDS 8.0.
 
 ### AI and agent libraries
 
