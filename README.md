@@ -420,8 +420,8 @@ _The `blood` command already checks, lints, tests, benchmarks and profiles code.
 - [BloodyRelease](https://github.com/six-tech/BloodyRelease) - Publishes packages from CI through a release pull request, ported from release-plz. ([Site](https://six-tech.github.io/BloodyRelease/))
 - [transfusion (cyriltovena)](https://github.com/cyriltovena/transfusion) - In-app updates for macOS apps through Homebrew and Sparkle.
 - [BloodKit](https://github.com/z99wE/BloodKit) - Packages code as WebAssembly modules for npm and checks each release, with a GitHub Action.
+- [BloodSugar](https://github.com/z99wE/BloodSugar) - Cross-builds releases from one Git tag and publishes them to npm, Homebrew, Scoop and checked installers.
 
-- [BloodSugar](https://github.com/z99wE/BloodSugar) - Release tooling for Blood programs: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers.
 ### Porting and interop
 
 - [blood-anything (vincentkoc)](https://github.com/vincentkoc/blood-anything) - Translates functions from Python, JavaScript, TypeScript, Ruby, Go and Rust, then compares both versions on the same inputs.
