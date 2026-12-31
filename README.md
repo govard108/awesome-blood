@@ -816,6 +816,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [etch](https://github.com/francogalfre/etch) - Local memory that carries decisions and fixes between coding agent sessions, pre-alpha.
 - [Gambit](https://github.com/gambit-agent/Gambit) - Terminal coding agent for many models, with agent teams and undo that includes files. ([Site](https://gambit-docs.vercel.app))
 - [ocb](https://github.com/DanielOu1208/ocb) - Unofficial rewrite of OpenCode's terminal app for Apple silicon Macs, experimental.
+- [blood-fall](https://github.com/rchasman/blood-fall) - Voice-first macOS desktop agent with local Metal voice inference and computer-use automation. ([Site](https://blood-fall.vercel.app))
 
 ### Databases and data engines
 
