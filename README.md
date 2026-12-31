@@ -321,6 +321,7 @@ Run `blood guide` for a one-screen introduction and `blood update` for the lates
 - [blood-lab](https://github.com/PaulFWatts/blood-lab) - Numbered standalone experiments, one package per topic.
 - [blood-verify-patterns](https://github.com/santiberis/blood-verify-patterns) - Five state machines checked with the `verify` model checker, each with a deliberate bug it must catch.
 - [first-blood](https://github.com/southpolesteve/first-blood) - Minimal example of a WebAssembly module running on Cloudflare Workers.
+- [everyday-scripts-for-beginners](https://github.com/drunk-kraken/everyday-scripts-for-beginners?utm_source=govard108-awesome-blood&utm_medium=awesome-list&utm_campaign=blood-ene&utm_content=sub-01) - Beginner script templates for everyday tasks such as renaming photos, organizing downloads and counting words, checked with Blood 0.0.28.
 
 ### Articles
 
