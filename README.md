@@ -1022,6 +1022,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bvim](https://github.com/qapquiz/bvim) - Modal terminal editor inspired by Neovim, with a fuzzy picker, language server client and built-in terminal.
 - [bleedhix](https://github.com/kulmicas/bleedhix) - Modal terminal editor for macOS and Linux with the keys of Helix.
 - [encre](https://github.com/MaxDbll/encre) - Terminal Markdown editor that formats while you type, with familiar shortcuts and mouse support.
+- [Drip (kriai)](https://github.com/kriai/drip) - Push-to-talk dictation for macOS that types at the cursor and runs speech recognition locally.
 
 ### Screen recording and video
 
