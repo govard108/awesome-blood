@@ -976,7 +976,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [blood-calculator](https://github.com/pedrohvsouza/blood-calculator) - GNOME Calculator rewritten without a toolkit.
 - [bloodshot (eduardozf)](https://github.com/eduardozf/bloodshot) - Screenshot tool for Linux with annotations, text recognition and uploads to S3.
 - [bloodsnap](https://github.com/navinor/bloodsnap) - Screenshots and screen recording with an editor for Windows 11.
-- [Traylit](https://github.com/PranshuBasak/Traylit) - Sixty small image, video, audio, text and file tools in the Windows tray. ([Site](https://traylit.pranshubasak.site))
+- [BloodTray](https://github.com/PranshuBasak/BloodTray) - 103 small tools for images, video, audio, text, the screen and the phone in the Windows tray. ([Site](https://bloodtray.pranshubasak.site))
 - [muoi](https://github.com/louishuyng/muoi) - Launcher for macOS with file search, clipboard history, notes and extensions. ([Site](https://muoi.app))
 - [ShareX Blood](https://github.com/ShareX/ShareX-Blood) - ShareX tools rewritten as standalone programs, from the ShareX team, experimental.
 - [Blood Bar](https://github.com/tuancookiez-hub/blood-bar) - Taskbar for Windows 11 with a liquid look, search, clipboard history and window layouts.
