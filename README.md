@@ -893,7 +893,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [mrow](https://github.com/ZainW/mrow) - Desktop app with the GitHub and GitLab reviews that wait for you.
 - [tick](https://github.com/leviathofnoesia/tick) - Checks a commit in a clean copy before pushing it from Windows.
 - [bgit](https://github.com/wlkr-si/bgit) - Everyday Git commands that never call `git` and read large repositories on several cores.
-- [Bleed-Git](https://github.com/duketopceo/bleed-git) - Git-compatible version control engine written in Blood.
+- [Bleed-Git](https://github.com/duketopceo/bleed-git) - Git-compatible version control engine and command-line tool, experimental.
 
 ### Security and system tools
 
