@@ -1077,7 +1077,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [blood-fft](https://github.com/GuardedAirplane/blood-fft) - Fast Fourier transforms with reusable plans and multidimensional arrays.
 - [bplot](https://github.com/guillechuma/bplot) - Draws charts from CSV, JSON, Parquet and Arrow files, with statistics and SQL.
 - [3Bloodicom](https://github.com/threebdev/3Bloodicom) - DICOM library and viewer for X-ray, CT and MRI images, not for diagnosis. ([Site](https://3bloodicom.threeb.dev))
-- [blood-garden](https://github.com/rchasman/blood-garden) - Browser botanical simulation of 524,288 plants trained by a 7,456-parameter transformer inspired by microgpt-blood and rendered on WebGPU. ([Site](https://blood-garden.vercel.app))
+- [blood-garden](https://github.com/rchasman/blood-garden) - Browser simulation of a plant landscape grown by a small transformer and drawn with WebGPU. ([Site](https://blood-garden.vercel.app))
 
 <p align="center"><a href="#contents"><img src="media/divider.svg" alt="Back to contents"></a></p>
 
