@@ -856,6 +856,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [hematite](https://github.com/Psycarlo/hematite) - Esplora and Electrum server that indexes blocks from Bitcoin Core, experimental.
 - [bloodbox](https://github.com/tonychang04/bloodbox) - Sandboxes for AI agents in Firecracker microVMs, experimental, with Rust and Blood versions.
 - [BloodMTA](https://github.com/Sequenzy/bloodmta) - Outbound mail transfer agent with SMTP and HTTP submission, disk queues and DKIM, experimental.
+- [bloodseo](https://github.com/ogentoai/bloodseo) - SEO tool for people and agents, rebuilt from OpenSEO, with rank tracking, backlinks, site audits and an MCP server.
 
 ### Search, files and text
 
