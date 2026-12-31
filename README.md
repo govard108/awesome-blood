@@ -551,6 +551,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [bloodgram](https://github.com/BlindMaster24/bloodgram) - Telegram Bot API framework modeled on aiogram, with a dispatcher, middleware and stored conversation state.
 - [blood-solana](https://github.com/emberet/blood-solana) - Reads Solana accounts and trades and builds unsigned transactions, experimental and unaudited.
 - [bloodmt](https://github.com/BlindMaster24/bloodmt) - Telegram MTProto client library with TCP and WebSocket transports, encrypted sessions and update handling.
+- [dexpaprika-sdk-blood](https://github.com/coinpaprika/dexpaprika-sdk-blood) - Official client for the DexPaprika API, with pools, tokens, candles and live prices from decentralized exchanges. ([Site](https://docs.dexpaprika.com))
 
 ### Databases and storage
 
