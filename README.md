@@ -530,6 +530,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-mail (simciudev)](https://github.com/simciudev/blood-mail) - Sends email through SMTP or the APIs of 15 providers, with an in-memory outbox for tests.
 - [serial.blood](https://github.com/Wobi848/serial.blood) - Opens, configures, reads and lists serial ports on Linux without C code, pre-alpha.
 - [blood-diameter](https://github.com/hyavari/blood-diameter) - Decodes, encodes and builds Diameter (RFC 6733) messages, with a C library, pre-alpha.
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) - Multiplex nonblocking TCP connections with independent deadlines and cooperative cancellation.
 
 ### Cloud and service SDKs
 
