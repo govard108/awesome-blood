@@ -983,6 +983,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Counterscroll](https://github.com/dmmulroy/counterscroll) - Reverses mouse wheel scrolling on macOS while the trackpad keeps natural scrolling.
 - [BloodToys](https://github.com/HughNonymous/BloodToys) - PowerToys and TranslucentTB utilities rebuilt as one app for Windows 11.
 - [Sangui](https://github.com/sw1ftin/sangui) - Hyprland desktop shell with a panel, start menu, screen capture and plugins, experimental.
+- [Bloodtalk](https://github.com/santhoshkammari/bloodtalk) - Offline English push-to-talk dictation for Linux on X11, with speech recognition on the CPU.
 
 ### Disk and file managers
 
