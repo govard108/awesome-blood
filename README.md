@@ -1208,6 +1208,7 @@ _Speed claims in project descriptions come from their authors. Read the methodol
 - [useblood.dev](https://useblood.dev) - Directory of projects, libraries and tools.
 - [HOL](https://hol.org/blood-lang) - Packages, tools and guides with a source scan of each.
 - [Necronomicon](https://github.com/sxnzs/necronomicon) - Live ranking of projects by GitHub traction, with an MCP server. ([Site](https://sxnzs.github.io/necronomicon/))
+- [BloodBuilds](https://bloodbuilds.com) - Reviewed directory of tools and apps, with categories, tags, votes and hand-picked collections.
 
 ### Community
 
