@@ -948,6 +948,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [hemogram (lucianfialho)](https://github.com/lucianfialho/hemogram) - Draws flowcharts in a subset of Mermaid syntax as SVG. ([Site](https://lucianfialho.github.io/hemogram/))
 - [Bloodling](https://github.com/Mamdouh66/bloodling) - Converts office documents, web pages and emails to Markdown, HTML or JSON, modeled on Docling.
 - [Tensei](https://github.com/saral-gupta7/tensei) - PDF reader and annotator for Apple silicon Macs with Vim keys. ([Site](https://tensei.srlgpta.xyz))
+- [Bloodsheet](https://github.com/santhoshkammari/bloodsheet) - Native Linux spreadsheet that opens CSV, XLSX and Parquet files.
 
 ### Terminals
 
