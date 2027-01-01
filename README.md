@@ -1058,6 +1058,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [sculptis](https://github.com/QromaDigital/sculptis) - Turns short text scripts into 3D models, renders and drawings, on Windows and in the browser.
 - [bloody3d](https://github.com/sylvanismm/bloody3d) - Turns short scripts into solid models, measurements and studio renders, with an MCP server.
 - [Bleed](https://github.com/R44VC0RP/bleed) - Browser design tool with layout, photo editing and shaders, for people and agents. ([Site](https://bleed.build))
+- [Cadaver](https://github.com/Archee-Studio/cadaver) - Headless CAD CLI for agents that reads, edits, converts and renders DWG and DXF files.
 
 ### Audio and music
 
