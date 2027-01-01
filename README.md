@@ -598,6 +598,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Structured extraction library that validates LLM JSON replies against a schema and retries with the exact validation errors.
 - [trabecule](https://github.com/elcoosp/trabecule) - Approximate nearest-neighbour index with HNSW, IVF, product quantization and filtered search.
 - [blood-mcp (ZeroSkere)](https://github.com/ZeroSkere/blood-mcp) - MCP client, policy router and test harness on top of the official `mcp` package.
+- [Heme (useCallback)](https://github.com/useCallback/heme) - Machine learning library: tensors and autograd, LLM training and LoRA fine-tuning, CPU inference with an OpenAI-compatible server, safetensors/GGUF/ONNX, tokenizers and DataFrames.
 
 ### Data formats and text
 
