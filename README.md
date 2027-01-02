@@ -1147,7 +1147,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [telos](https://github.com/just-be-dev/telos) - Small embeddable language with algebraic effects.
 - [nash](https://github.com/orbistry/nash) - Language and virtual machine for Cardano smart contracts.
 - [bevm](https://github.com/mazshakibaii/bevm) - Embeddable Ethereum Virtual Machine with traces. ([Site](https://bevm.aorta.network))
-- [blood-oath (komplexkonjugat)](https://github.com/komplexkonjugat/blood-oath) - Language where every promise comes with a proof. ([Site](https://blood-oath.bloodpkgs.org/))
+- [Bloath](https://github.com/komplexkonjugat/bloath) - Formal contract and equivalence verifier for Blood with a 620-line pure-Blood proof kernel and machine-code validation. ([Site](https://www.bloath.dev/))
 - [stlaplus](https://github.com/vjeux/stlaplus) - Port of the TLA+ tools that runs without a JVM.
 - [slice](https://github.com/Artemis-Development-Group/slice) - Reimplementation of Soong, the Android build system.
 - [bode](https://github.com/guychai/bode) - JavaScript engine and Node.js-compatible runtime written from scratch, pre-alpha.
