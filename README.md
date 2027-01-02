@@ -770,6 +770,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [bloodwright (Thimorrow)](https://github.com/Thimorrow/bloodwright) - Browser driver and test runner that is partly compatible with Playwright, alpha. ([Site](https://bloodwright.thimofej.de))
 - [bloodwright (collective-sw)](https://github.com/collective-sw/bloodwright) - Browser automation and testing library for Chrome with an API modeled on Playwright.
 - [Bloodcept](https://github.com/codeceptjs/bloodcept) - JavaScript test runner with Blood Browser included.
+- [coldblood](https://github.com/0motionguy/coldblood) - Converts web pages, PDFs and Office files to Markdown and crawls websites, as a command-line program and MCP server. ([Site](https://coldblood.dev))
 
 ### Model inference
 
