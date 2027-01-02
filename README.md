@@ -737,6 +737,7 @@ _Community packages. Look at the <a href="#official-packages">official ones</a> 
 - [Framewake](https://github.com/danjdewhurst/framewake) - Deterministic 2D engine with replays, run comparison and a browser editor, experimental. ([Site](https://framewake.ddewhurst.com/))
 - [Niubee](https://github.com/NiubeeSoft/NiubeeGame) - Deterministic 2D and 3D engine with replays, physics and pathfinding for desktop and WebAssembly.
 - [saucer](https://github.com/archodev/saucer) - Small real-time 3D engine for Macs that also renders movies and still pictures.
+- [BloodVolt](https://github.com/ThreeNativeHQ/bloodvolt) - Experimental 3D game engine with the Unity API, scripted in Blood, for the browser (WebGPU), Linux, Windows, macOS and Android; clean room, not affiliated with Unity Technologies.
 
 ### Runtime, services and observability
 
