@@ -995,6 +995,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [Vein (goamaan)](https://github.com/goamaan/Vein) - Finder alternative for macOS with a disk space map and undo.
 - [hemorrhage](https://github.com/consolelabs/hemorrhage) - Disk cleaner for the macOS terminal that follows the rules of Mole. ([Site](https://hemorrhage.console.so))
 - [Blodo](https://github.com/sogik/blodo) - File manager for Linux with search, archives and background copying.
+- [Bleedvalve](https://github.com/codzz/bleedvalve) - Disk space map that also shows what is inside WSL and Docker Desktop disks on Windows, and shrinks them.
 
 ### Productivity and communication
 
