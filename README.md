@@ -927,6 +927,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [BloodVessel](https://github.com/z99wE/BloodVessel) - Verifies, stores and unpacks OCI container images, and hands execution to runc or crun.
 - [bleaks](https://github.com/ricardo-devis-agullo/bleaks) - Port of the betterleaks secret scanner for folders, archives and Git history.
 - [ramcap](https://github.com/SauravKanchan/ramcap) - Stops a command and everything it started when their total memory passes a cap, for macOS.
+- [blood-fetch (Zukioralian)](https://github.com/Zukioralian/blood-fetch) - Shows system information with a distro logo on Linux, macOS and Windows, with 89 modules and omni-fetch config compatibility.
 
 ### Documents and publishing
 
